@@ -74,14 +74,15 @@ Match the original result before you extend it.
 
 1. Record the target numbers from the paper, with table and column.
 2. Translate line by line. Do not improve the code at this stage.
-3. Compare against these tolerances:
+3. Round your number to the digits the paper prints. A paper that prints -1.632 matches -1.631 to
+   -1.633. It does not match -1.628. Compare against these tolerances:
 
 | Quantity | Tolerance |
 |---|---|
 | Counts | Exact |
-| Point estimates | 0.01 |
-| Standard errors | 0.05 |
-| Percentages | 0.1 percentage points |
+| Point estimates | Equal at the digits the paper prints, give or take 1 in the last digit |
+| Standard errors | Same as point estimates. For bootstrap or simulated errors, set a tolerance per target and record it with the targets |
+| Percentages | Same as point estimates |
 | P-values | Same significance level |
 
 4. If a target does not match, find the step that causes the difference and write down what you
