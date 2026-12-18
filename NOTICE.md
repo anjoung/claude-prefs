@@ -17,6 +17,8 @@ Adapted files:
 - `agents/stata-reviewer.md`
 - `agents/verifier.md`
 - `modules/research.md` (the replication and exploration sections)
+- `rules/python-code-conventions.md` (the layout of sections 1 to 4, 7 and 8, which follows the R
+  conventions)
 - `rules/r-code-conventions.md`
 - `rules/stata-code-conventions.md`
 - `skills/devils-advocate/SKILL.md`
@@ -48,3 +50,7 @@ No text is copied from these sources.
   [Google Technical Writing courses](https://developers.google.com/tech-writing), the
   [Microsoft Writing Style Guide](https://learn.microsoft.com/style-guide/welcome/) and the
   [GitLab documentation style guide](https://docs.gitlab.com/development/documentation/styleguide/).
+  The source line under a rule names the guides that it draws on.
+- The Python conventions follow the
+  [Google Python Style Guide](https://google.github.io/styleguide/pyguide.html) for naming, imports,
+  comprehensions, lambdas and docstrings, with my own exceptions.

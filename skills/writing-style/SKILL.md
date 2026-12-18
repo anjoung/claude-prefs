@@ -19,8 +19,8 @@ keeps only the rules that are easy to search for, and those are the least import
 
 ## To draft
 
-1. Settle the reader, the decision or question the document serves, and its kind: reference, how-to,
-   record or report. Ask only for what you cannot find.
+1. Settle the reader, the decision or question the document serves, and its kind: hub, reference,
+   stage note, record, review or report. Ask only for what you cannot find.
 2. Read `guide.md` in full.
 3. Draft with the sentence that the reader came for at the top.
 4. Run the two-pass check at the end of the guide. The first pass is a reading test by a subagent in
