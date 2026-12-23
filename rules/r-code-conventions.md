@@ -86,7 +86,6 @@ saveRDS(result, file.path("3edited", "descriptive_name.rds"))
    ```
 3. The line is in a numerically intensive section (simulation loops, estimation routines, inference calculations)
 
-
 ## 8. Code Quality Checklist
 
 ```
